@@ -78,4 +78,4 @@ Final Year Electronics Engineering student with academic and hands-on experience
 
 **Email:** pratham8070@gmail.com
 
-**LinkedIn:** *(Add your LinkedIn profile link)*
+**LinkedIn:** https://www.linkedin.com/in/pratham-patil-580b49337/
